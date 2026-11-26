@@ -2,7 +2,7 @@ import { departments, doctors } from "@/lib/data";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
-import { CheckCircle2, ChevronRight, Stethoscope } from "lucide-react";
+import { CheckCircle2 } from "lucide-react";
 
 export default async function DepartmentDetailPage({ params }: { params: Promise<{ id: string }> }) {
   // Next.js 15 mein params ko await karna hota hai

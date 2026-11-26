@@ -20,7 +20,7 @@ export default function AboutPage() {
             A fast-growing healthcare beacon in the region, committed to redefining medical standards. Established with a vision to bring world-class healthcare within the reach of every individual, Lakshmi Narayan Hospital has grown from a specialized clinic to a multi-specialty powerhouse.
           </p>
           <p className="text-slate-600 text-lg leading-relaxed italic">
-            "We believe that technology should heal, but compassion should cure."
+            &quot;We believe that technology should heal, but compassion should cure.&quot;
           </p>
           <ul className="space-y-4">
             {["Patient-First Approach", "Advanced Technology", "Affordable Care", "Ethical Practices"].map((item, i) => (
@@ -32,12 +32,11 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Leadership */}
       <section className="py-16 bg-slate-50">
         <div className="container mx-auto px-4 max-w-3xl text-center">
            <h2 className="text-3xl font-bold text-slate-900 mb-6">Message from the Director</h2>
            <p className="text-lg text-slate-600 italic mb-6">
-             "We realized that being in a hospital can be an uneasy experience. Therefore, our values of Compassion, Attitude, Respect, Excellence, and Service drive us to create an environment that enables recovery in the truest sense."
+             &quot;We realized that being in a hospital can be an uneasy experience. Therefore, our values of Compassion, Attitude, Respect, Excellence, and Service drive us to create an environment that enables recovery in the truest sense.&quot;
            </p>
            <h3 className="text-xl font-bold text-primary">Mr. Prayank Khare</h3>
            <p className="text-slate-500">Managing Director</p>

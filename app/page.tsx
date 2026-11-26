@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
-import { PhoneCall, CalendarCheck, HeartPulse, Stethoscope, ShieldCheck, ChevronRight, Activity, Users, Award, Bed } from "lucide-react";
+import { PhoneCall, CalendarCheck, HeartPulse, Stethoscope, ChevronRight, Users, Award, Bed } from "lucide-react";
 import { departments, doctors } from "@/lib/data";
 
 export default function Home() {

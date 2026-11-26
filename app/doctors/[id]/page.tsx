@@ -61,7 +61,8 @@ export default async function DoctorDetailPage({ params }: { params: Promise<{ i
               </div>
 
               <div className="flex gap-4">
-                <Link href="/appointment" className="flex-1">
+                {/* Yahan doctor ka naam query param mein pass ho raha hai */}
+                <Link href={`/appointment?doctor=${encodeURIComponent(doctor.name)}`} className="flex-1">
                   <Button className="w-full h-12 bg-primary hover:bg-primary/90 text-white font-bold text-lg rounded-xl">
                     <CalendarCheck className="mr-2 h-5 w-5" /> Book Appointment
                   </Button>
