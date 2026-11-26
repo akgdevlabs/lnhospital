@@ -1,13 +1,14 @@
 "use client";
 
 import { useSearchParams } from "next/navigation";
-import { useState } from "react";
+import { useState, Suspense } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { CalendarCheck, Stethoscope } from "lucide-react";
 
-export default function AppointmentPage() {
+// 1. Ye component useSearchParams hook use karta hai
+function AppointmentFormContent() {
   const searchParams = useSearchParams();
   const doctorName = searchParams.get("doctor"); // e.g. ?doctor=Dr. Pratik Khare
 
@@ -103,5 +104,20 @@ export default function AppointmentPage() {
         </div>
       </div>
     </div>
+  );
+}
+
+// 2. Main page component jo is content ko Suspense ke andar wrap karta hai
+export default function AppointmentPage() {
+  return (
+    <Suspense fallback={
+      <div className="min-h-screen flex items-center justify-center bg-accent/30">
+        <div className="text-center">
+          <p className="text-lg font-semibold text-slate-600">Loading appointment form...</p>
+        </div>
+      </div>
+    }>
+      <AppointmentFormContent />
+    </Suspense>
   );
 }
