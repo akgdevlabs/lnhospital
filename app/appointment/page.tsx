@@ -4,7 +4,7 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
-import { CalendarCheck, Stethoscope } from "lucide-react";
+import { CalendarCheck } from "lucide-react";
 
 export default function AppointmentPage() {
   const [isSubmitted, setIsSubmitted] = useState(false);
